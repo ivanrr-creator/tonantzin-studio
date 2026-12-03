@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TONANTZIN studio | Arquitectura & Diseño</title>
+  <!-- Tipografías editoriales de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <a href="#portada" class="brand">TONANTZIN <span>studio</span></a>
+    <nav>
+      <a href="#portada">Inicio</a>
+      <a href="#cafeteria">Cafetería</a>
+      <a href="#despacho">Despacho</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#redes">Redes Sociales</a>
+    </nav>
+  </header>
+
+  <!-- 1. PORTADA EDITORIAL CON IMAGEN DE PROYECTO Y LOGO EN ESQUINA -->
+  <section id="portada" class="hero">
+    <img src="portada-proyecto.jpg" alt="Vista principal de La Pasionaria" class="hero-bg-img">
+    <div class="hero-overlay"></div>
+
+    <!-- Logo acomodado en la esquina superior izquierda -->
+    <a href="#despacho" class="hero-corner-logo" title="Tonantzin Studio">
+      <img src="logo.png" alt="Logo Tonantzin Studio">
+    </a>
+
+    <!-- Información principal en la parte inferior -->
+    <div class="hero-bottom">
+      <div class="hero-text">
+        <span class="eyebrow">Cafetería Etnobotánica</span>
+        <h1>La Pasionaria</h1>
+        <p class="hero-tagline">La naturaleza también se disfruta alrededor de una taza de café.</p>
+      </div>
+      <div class="hero-actions">
+        <a href="#cafeteria" class="btn-primary">Explorar el espacio</a>
+        <a href="#proyectos" class="btn-outline">Otros Proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PROYECTO PRINCIPAL: CAFETERÍA -->
+  <section id="cafeteria" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01 / Cafetería</span>
+        <h2>La Pasionaria | Cafetería Etnobotánica</h2>
+        <p class="section-lead">
+          Diseño arquitectónico y de interiores enfocado en la calidez sensorial, el recorrido fluido entre barra y comensales, y la integración de flora endémica con luz natural.
+        </p>
+      </div>
+
+      <!-- Imagen destacada de la cafetería -->
+      <figure class="featured-media zoomable">
+        <img src="cafeteria-principal.jpg" alt="Vista principal de La Pasionaria">
+      </figure>
+
+      <!-- Memoria Conceptual a ancho editorial (sin hueco vacío a la derecha) -->
+      <div class="text-block" style="max-width: 820px; margin-bottom: 3.5rem;">
+        <h3>Memoria Conceptual</h3>
+        <p>
+          El proyecto parte de la idea de convertir la pausa del café en una experiencia etnobotánica y tranquila. Se trabajó con una paleta de materiales naturales —maderas cálidas, piedra aparente, acabados minerales y vegetación interior— que suavizan la acústica y generan confort térmico y visual.
+        </p>
+        <p>
+          La distribución organiza el espacio en tres atmósferas: un área dinámica de barra y pedido rápido al frente, una zona central de mesas colaborativas rodeadas de especies botánicas y un rincón íntimo hacia el patio iluminado.
+        </p>
+      </div>
+
+      <!-- Galería de Planos y Renders de la Cafetería -->
+      <h3 class="subsection-title">Planimetría & Cortes</h3>
+      <div class="gallery-grid">
+        <figure class="media-card zoomable">
+          <img src="cafeteria-planta.jpg" alt="Planta arquitectónica de la cafetería">
+          <figcaption>Planta arquitectónica y zonificación de mobiliario</figcaption>
+        </figure>
+        <figure class="media-card">
+          <video controls preload="metadata" playsinline>
+            <source src="cafeteria-corte.mp4" type="video/mp4">
+            Tu navegador no soporta la reproducción de video.
+          </video>
+          <figcaption>Corte longitudinal e iluminación natural</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. EL DESPACHO -->
+  <section id="despacho" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02 / Estudio</span>
+        <h2>Sobre Tonantzin Studio</h2>
+      </div>
+
+      <div class="split-layout">
+        <div class="text-block">
+          <p class="large-quote">
+            “Diseñamos arquitectura que dialoga con su contexto, honra los materiales locales y pone en el centro la experiencia humana.”
+          </p>
+          <p>
+            <strong>TONANTZIN studio</strong> nace como un taller de arquitectura e interiorismo dedicado a proyectar espacios habitables, comerciales y culturales con rigor técnico y sensibilidad estética. Cada propuesta busca equilibrio entre función, proporción estructural y atmósfera.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <span>01</span>
+            <h4>Arquitectura & Contexto</h4>
+            <p>Análisis bioclimático, orientación y respuesta sensible al entorno urbano.</p>
+          </div>
+          <div class="pillar-card">
+            <span>02</span>
+            <h4>Interiorismo Comercial</h4>
+            <p>Diseño de identidad espacial, iluminación y mobiliario a medida para marcas.</p>
+          </div>
+          <div class="pillar-card">
+            <span>03</span>
+            <h4>Visualización & Maqueta</h4>
+            <p>Representación técnica, modelado 3D y exploración volumétrica física.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PROYECTOS DEL DESPACHO -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03 / Portafolio</span>
+        <h2>Proyectos del Despacho</h2>
+        <p class="section-lead">Selección de propuestas arquitectónicas desarrolladas por el estudio.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card zoomable">
+          <div class="project-img-wrap">
+            <img src="proyecto-1.jpg" alt="Cafera Espacio Gastronómico">
+          </div>
+          <div class="project-info">
+            <span class="tag">Espacio Gastronómico · 2026</span>
+            <h3>Cafera</h3>
+            <p>Pabellón culinario articulado alrededor de un patio ajardinado que integra cocina abierta, ventilación cruzada y materiales pétreos locales.</p>
+          </div>
+        </article>
+
+        <article class="project-card zoomable">
+          <div class="project-img-wrap">
+            <img src="proyecto-2.jpg" alt="Pabellón Cultural">
+          </div>
+          <div class="project-info">
+            <span class="tag">Cultural · 2026</span>
+            <h3>Biblioteca Ágora Verde</h3>
+            <p>Estructura ligera de madera laminada y celosía cerámica diseñada como punto de encuentro comunitario.</p>
+          </div>
+        </article>
+
+        <article class="project-card zoomable">
+          <div class="project-img-wrap">
+            <img src="proyecto-3.jpg" alt="Taller Creativo">
+          </div>
+          <div class="project-info">
+            <span class="tag">Interiorismo · 2025</span>
+            <h3>Estudio & Galería</h3>
+            <p>Rehabilitación de espacio industrial para oficinas creativas con iluminación cenital controlada.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. REDES SOCIALES -->
+  <section id="redes" class="section section-dark">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04 / Contacto</span>
+        <h2>¿Imaginamos tu próximo espacio?</h2>
+        <p class="section-lead">Desarrollamos proyectos desde el concepto inicial hasta la entrega de obra. Escríbenos y llevemos a cabo tu espacio juntos.</p>
+      </div>
+
+      <div class="social-grid">
+        <a href="https://www.instagram.com/tonantzin_studio" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">Instagram</span>
+          <strong>@tonantzin_studio</strong>
+          <p>Renders, maquetas y proceso de diseño</p>
+        </a>
+
+        <a href="https://www.tiktok.com/@tonantzin.studio" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">TikTok</span>
+          <strong>@tonantzin.studio</strong>
+          <p>Recorridos virtuales y detrás de cámaras</p>
+        </a>
+
+        <a href="https://x.com/tonantzinstudio" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">X</span>
+          <strong>@tonantzinstudio</strong>
+          <p>Actualizaciones, inspiración y arquitectura</p>
+        </a>
+
+        <a href="mailto:despachotonantzinarqui@gmail.com" class="social-card">
+          <span class="social-platform">Correo Electrónico</span>
+          <strong>despachotonantzinarqui@gmail.com</strong>
+          <p>Consultas y colaboraciones académicas</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 TONANTZIN studio · Arquitectura & Diseño · Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Visor Lightbox para ampliar planos y renders al hacer clic -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Vista ampliada">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.zoomable').forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        const cap = item.querySelector('figcaption, h3');
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = cap ? cap.textContent : img.alt;
+        lightbox.classList.add('active');
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('active');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+  </script>
+
+</body>
+</html>
